@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lara Luíza Makeup • Noivas BH (Lourdes) | Beleza Natural & Pele Glow</title>
+  <meta name="description" content="Maquiadora em Belo Horizonte (Lourdes) especializada em noivas, madrinhas e formandas. Beleza natural com pele glow. Agende seu horário pelo WhatsApp." />
+  <meta name="theme-color" content="#0b1220" />
+  <meta property="og:title" content="Lara Luíza Makeup • Noivas BH (Lourdes)" />
+  <meta property="og:description" content="Maquiagem profissional para noivas, madrinhas e formandas. Beleza natural & pele glow. Agende seu horário." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1200&q=80" />
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <style>
+    /* ========= Design tokens ========= */
+    :root{
+      --bg-900:#0b1220;      /* azul escuro */
+      --bg-850:#0e1526;
+      --bg-800:#121a2b;
+      --bg-700:#1a2440;
+      --fg-100:#f6f7fb;      /* texto claro */
+      --fg-200:#dfe3ee;
+      --muted:#a7afc2;
+      --accent:#ff7a59;      /* laranja principal */
+      --accent-700:#e86546;
+      --radius:14px;
+      --shadow: 0 10px 30px rgba(0,0,0,.25);
+      --maxw: 1140px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg-900);color:var(--fg-100);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial}
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:var(--maxw);margin:auto;padding:0 20px}
+    .btn{display:inline-flex;align-items:center;gap:.6rem;border-radius:999px;padding:.9rem 1.25rem;font-weight:700;letter-spacing:.2px;transition:.2s ease;white-space:nowrap}
+    .btn--primary{background:var(--accent);color:#160c08;border:2px solid var(--accent)}
+    .btn--primary:hover{background:var(--accent-700);border-color:var(--accent-700);transform:translateY(-1px)}
+    .btn--ghost{border:2px solid #ffffff2a;color:var(--fg-100);background:transparent}
+    .btn--ghost:hover{background:#ffffff12}
+    .tag{display:inline-block;padding:.25rem .6rem;border:1px solid #ffffff22;border-radius:999px;font-size:.8rem;color:var(--fg-200);background:#ffffff10}
+    .section{padding:72px 0}
+    h2.section-title{font-size:clamp(1.4rem,3.2vw,2rem);margin:0 0 18px}
+    .muted{color:var(--muted)}
+
+    .grid{display:grid;gap:28px}
+    .grid-2{grid-template-columns:1fr;gap:32px}
+    .grid-3{grid-template-columns:1fr;gap:24px}
+    @media(min-width:880px){.grid-2{grid-template-columns:1.1fr .9fr}.grid-3{grid-template-columns:repeat(3,1fr)}}
+
+    /* ========= Header ========= */
+    header{position:sticky;top:0;z-index:50;background:linear-gradient(180deg,#0b1220,rgba(11,18,32,.92));backdrop-filter: blur(8px);border-bottom:1px solid #ffffff0d}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .logo{display:flex;align-items:center;gap:.7rem;font-weight:900;letter-spacing:.3px}
+    .logo mark{background:linear-gradient(45deg,var(--accent),#ffb199);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+    .nav a{padding:.5rem .75rem;border-radius:8px;color:var(--fg-200)}
+    .nav a:hover{background:#ffffff10}
+    .menu-toggle{display:inline-flex;flex-direction:column;gap:4px;border:0;background:transparent;color:var(--fg-100)}
+    .menu-toggle span{width:24px;height:2px;background:var(--fg-100);display:block;border-radius:2px}
+    @media(min-width:860px){.menu-toggle{display:none}}
+
+    .nav-right{display:flex;gap:12px;align-items:center}
+    #mobileMenu{display:none}
+    @media(max-width:859px){
+      #desktopMenu{display:none}
+      #mobileMenu{display:flex;flex-direction:column;padding:12px 0;border-top:1px solid #ffffff14}
+      #mobileMenu a{padding:10px 12px}
+    }
+
+    /* ========= Hero ========= */
+    .hero{position:relative;isolation:isolate}
+    .hero .bg{
+      position:absolute;inset:0;z-index:-2;background:
+      radial-gradient(1200px 800px at 10% 0%, #ff7a5915, transparent 60%),
+      radial-gradient(900px 600px at 100% 50%, #5aaef510, transparent 60%),
+      url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      filter:saturate(1.05) brightness(.85) contrast(1.05);
+    }
+    .hero .overlay{position:absolute;inset:0;background:linear-gradient(180deg,#0b1220b0 0%, #0b1220ee 60%, #0b1220 100%);z-index:-1}
+    .hero-content{padding:92px 0 56px}
+    .eyebrow{margin:0 0 10px;color:var(--muted)}
+    .title{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:.2rem 0 .8rem;font-weight:900;letter-spacing:.2px}
+    .subtitle{max-width:58ch;color:var(--fg-200)}
+    .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+    .badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+    .badge{background:#ffffff10;border:1px solid #ffffff22;padding:.35rem .6rem;border-radius:999px;font-size:.82rem;color:var(--fg-200)}
+
+    /* ========= Cards / Sections ========= */
+    .card{background:linear-gradient(180deg,#141b2d,#0f1726);border:1px solid #ffffff14;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .card .pad{padding:22px}
+    .kpis{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px}
+    .kpi{display:flex;align-items:center;gap:8px;color:var(--fg-200);font-size:.92rem}
+    .kpi svg{flex:0 0 18px}
+    .price{font-size:1.8rem;font-weight:900}
+    .pill{display:inline-block;border:1px solid #ffffff1a;background:#ffffff10;border-radius:999px;padding:.2rem .6rem;font-size:.8rem;color:var(--fg-200)}
+
+    /* ========= Gallery ========= */
+    .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    @media(min-width:720px){.gallery{grid-template-columns:repeat(4,1fr)}}
+    .gallery a{position:relative;border-radius:12px;overflow:hidden;border:1px solid #ffffff15}
+    .gallery img{aspect-ratio:1/1;object-fit:cover;transition:transform .35s ease}
+    .gallery a:hover img{transform:scale(1.04)}
+
+    /* ========= Testimonials ========= */
+    blockquote{margin:0}
+    .quote{background:#0f1730;border:1px solid #ffffff14;border-radius:12px;padding:18px}
+    .quote footer{margin-top:10px;color:var(--muted)}
+
+    /* ========= FAQ ========= */
+    details{background:#10182b;border:1px solid #ffffff14;border-radius:12px;padding:14px 16px}
+    details+details{margin-top:10px}
+    summary{cursor:pointer;font-weight:700}
+    details[open]{background:#0f1730}
+
+    /* ========= Footer ========= */
+    footer{border-top:1px solid #ffffff12;background:#0a0f1c}
+    .foot{display:grid;gap:14px;grid-template-columns:1fr}
+    @media(min-width:720px){.foot{grid-template-columns:1.4fr .8fr}}
+    .copyright{color:#a7afc2;font-size:.9rem}
+
+    /* Motion reduce */
+    @media (prefers-reduced-motion: reduce){
+      *{animation:none !important;transition:none !important}
+    }
+    /* Screenreader only */
+    .sr-only{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+  </style>
+</head>
+<body>
+
+  <!-- ======= Header ======= -->
+  <header>
+    <nav class="container nav" aria-label="Navegação principal">
+      <a class="logo" href="#top" aria-label="Lara Luíza Makeup, início">
+        <span>lara <mark>luíza</mark> makeup</span>
+      </a>
+
+      <button class="menu-toggle" aria-controls="mobileMenu" aria-expanded="false" id="menuBtn">
+        <span></span><span></span><span></span>
+        <span class="sr-only" aria-hidden="true">menu</span>
+      </button>
+
+      <ul id="desktopMenu">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a class="btn btn--ghost" href="https://www.instagram.com/laraluizamakeup_/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn btn--primary" href="https://wa.me/5531999999999?text=Oi%2C+gostaria+de+agendar+uma+make" target="_blank" rel="noopener">
+          Agendar no WhatsApp
+        </a>
+        <!-- TODO: troque 5531999999999 pelo número real -->
+      </div>
+    </nav>
+    <div class="container" id="mobileMenu" role="region" aria-label="Menu mobile">
+      <a href="#servicos">Serviços</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#faq">FAQ</a>
+    </div>
+  </header>
+
+  <!-- ======= Hero ======= -->
+  <section class="hero" id="top" aria-label="Destaque">
+    <div class="bg" aria-hidden="true"></div>
+    <div class="overlay" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <p class="eyebrow tag">Lourdes • Belo Horizonte</p>
+      <h1 class="title">Noivas, madrinhas e formandas com <span style="color:var(--accent)">beleza natural</span> & pele glow ✨</h1>
+      <p class="subtitle">Maquiagem profissional com foco em realçar traços reais, alta durabilidade e acabamento fotográfico. Atendimento sob agendamento.</p>
+      <div class="hero-cta">
+        <a class="btn btn--primary" href="https://wa.me/5531999999999?text=Oi%2C+quero+agendar+uma+make" target="_blank" rel="noopener">Agendar agora</a>
+        <a class="btn btn--ghost" href="#portfolio">Ver portfólio</a>
+      </div>
+      <div class="badges">
+        <span class="badge">Especialista em Noivas</span>
+        <span class="badge">Pele glow • longa duração</span>
+        <span class="badge">Fast Makeup disponível</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Serviços ======= -->
+  <section class="section" id="servicos" aria-label="Serviços">
+    <div class="container">
+      <h2 class="section-title">Serviços</h2>
+      <p class="muted">Acabamento natural com foco em fotografia e conforto. Escolha o serviço ideal para seu evento.</p>
+      <div class="grid grid-3" style="margin-top:22px">
+        <!-- Card 1 -->
+        <article class="card">
+          <div class="pad">
+            <h3>Noiva Clássica</h3>
+            <p class="muted">Pele glow, olhos definidos e lábios em tom suave. Teste prévio recomendado.</p>
+            <div class="kpis">
+              <div class="kpi">
+                <!-- icon -->
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 7L9 18l-5-5" stroke="#2ecc71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Prova d’água & fixação
+              </div>
+              <div class="kpi">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 8v4l3 3" stroke="#2ecc71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                2h30 de sessão
+              </div>
+            </div>
+            <p style="margin:10px 0 14px"><span class="pill">Prova de noiva disponível</span></p>
+            <p class="price">R$ <!-- TODO: preço noiva --></p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <a class="btn btn--primary" href="https://wa.me/5531999999999?text=Oi%2C+quero+agendar+NOIVA" target="_blank" rel="noopener">Reservar</a>
+              <a class="btn btn--ghost" href="#faq">Tirar dúvidas</a>
+            </div>
+          </div>
+        </article>
+        <!-- Card 2 -->
+        <article class="card">
+          <div class="pad">
+            <h3>Madrinhas & Convidadas</h3>
+            <p class="muted">Olhar marcante com harmonia ao vestido. Opções soft glam.</p>
+            <div class="kpis">
+              <div class="kpi">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 7L9 18l-5-5" stroke="#2ecc71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Preparação de pele completa
+              </div>
+              <div class="kpi">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 8v4l3 3" stroke="#2ecc71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                1h30 de sessão
+              </div>
+            </div>
+            <p class="price">R$ <!-- TODO: preço madrinha --></p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <a class="btn btn--primary" href="https://wa.me/5531999999999?text=Oi%2C+quero+agendar+MADRINHA" target="_blank" rel="noopener">Reservar</a>
+              <a class="btn btn--ghost" href="#portfolio">Ver exemplos</a>
+            </div>
+          </div>
+        </article>
+        <!-- Card 3 -->
+        <article class="card">
+          <div class="pad">
+            <h3>Fast Makeup</h3>
+            <p class="muted">Leve, prática e com acabamento profissional — perfeita para eventos rápidos.</p>
+            <div class="kpis">
+              <div class="kpi">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 7L9 18l-5-5" stroke="#2ecc71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Até 45 min
+              </div>
+              <div class="kpi">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 8v4l3 3" stroke="#2ecc71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Acabamento natural
+              </div>
+            </div>
+            <p class="price">R$ <!-- TODO: preço fast --></p>
+            <a class="btn btn--primary" href="https://wa.me/5531999999999?text=Oi%2C+quero+agendar+FAST+MAKEUP" target="_blank" rel="noopener">Reservar</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Portfólio ======= -->
+  <section class="section" id="portfolio" aria-label="Portfólio">
+    <div class="container">
+      <h2 class="section-title">Portfólio</h2>
+      <p class="muted">Alguns resultados recentes — foco em pele luminosa, durabilidade e fotografia.</p>
+      <div class="gallery" style="margin-top:18px">
+        <!-- Use suas fotos reais aqui -->
+        <a href="#" aria-label="Noiva acabamento glow">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1531123414780-f742be20d6be?auto=format&fit=crop&w=800&q=70" alt="Maquiagem de noiva com pele glow">
+        </a>
+        <a href="#" aria-label="Olhos esfumados macios">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=70" alt="Olhos esfumados tom marrom suave">
+        </a>
+        <a href="#" aria-label="Close pele natural">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1544717297-fa95b6ee964d?auto=format&fit=crop&w=800&q=70" alt="Close de pele natural e iluminada">
+        </a>
+        <a href="#" aria-label="Formanda">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1520975922284-9d08c8955d88?auto=format&fit=crop&w=800&q=70" alt="Make formanda com delineado discreto">
+        </a>
+        <a href="#" aria-label="Madrinha">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=800&q=70" alt="Madrinha com olho marcado e pele acetinada">
+        </a>
+        <a href="#" aria-label="Batom nude">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=70" alt="Batom nude e iluminador sutil">
+        </a>
+        <a href="#" aria-label="Pele resistente a flashes">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1508214064065-614167361975?auto=format&fit=crop&w=800&q=70" alt="Pele preparada para fotografia com flash">
+        </a>
+        <a href="#" aria-label="Fast makeup leve">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1515468381879-40d0ded81016?auto=format&fit=crop&w=800&q=70" alt="Fast makeup leve e natural">
+        </a>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px">
+        <a class="btn btn--ghost" href="https://www.instagram.com/laraluizamakeup_/reels/" target="_blank" rel="noopener">Ver mais no Instagram</a>
+        <a class="btn btn--primary" href="https://wa.me/5531999999999?text=Oi%2C+vi+o+portf%C3%B3lio+e+quero+agendar" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Depoimentos ======= -->
+  <section class="section" id="depoimentos" aria-label="Depoimentos">
+    <div class="container">
+      <h2 class="section-title">O que dizem as clientes</h2>
+      <div class="grid grid-3" style="margin-top:16px">
+        <blockquote class="quote">
+          “A make durou a festa inteira e fiquei linda nas fotos! Exatamente o natural que eu queria.”
+          <footer>— Ana Paula, noiva</footer>
+        </blockquote>
+        <blockquote class="quote">
+          “Cheguei com pouco tempo e a fast makeup salvou meu evento. Leve e com acabamento perfeito.”
+          <footer>— Luiza, convidada</footer>
+        </blockquote>
+        <blockquote class="quote">
+          “A Lara entendeu meu vestido e harmonizou a maquiagem com as cores. Amei o resultado!”
+          <footer>— Camila, madrinha</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CTA de agenda ======= -->
+  <section class="section" aria-label="Agende seu horário" style="padding:56px 0;background:linear-gradient(180deg,#121a2b,#0e1526);border-top:1px solid #ffffff12;border-bottom:1px solid #ffffff12">
+    <div class="container">
+      <div class="grid grid-2">
+        <div>
+          <h2 class="section-title">Vagas de <span style="color:var(--accent)">[MÊS/2025]</span> abertas</h2>
+          <p class="muted">Atendimento em estúdio — Lourdes, Belo Horizonte. Solicite disponibilidade pelo WhatsApp e garanta seu horário.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px">
+            <a class="btn btn--primary" href="https://wa.me/5531999999999?text=Oi%2C+quero+saber+disponibilidade" target="_blank" rel="noopener">Perguntar disponibilidade</a>
+            <a class="btn btn--ghost" href="#faq">Ver FAQ</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="pad">
+            <h3 style="margin-top:0">Resumo rápido</h3>
+            <ul class="muted" style="margin:8px 0 0;padding-left:1.1rem">
+              <li>Local: Lourdes — BH</li>
+              <li>Opções: Noiva • Madrinhas • Formandas • Fast Makeup</li>
+              <li>Pagamentos: Pix / Cartão / Sinal para reserva</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FAQ ======= -->
+  <section class="section" id="faq" aria-label="Perguntas frequentes">
+    <div class="container">
+      <h2 class="section-title">FAQ</h2>
+      <details>
+        <summary>Onde é o atendimento?</summary>
+        <p class="muted">Em estúdio na região de <strong>Lourdes – Belo Horizonte</strong>. O endereço é enviado após a confirmação do agendamento.</p>
+      </details>
+      <details>
+        <summary>Como garanto meu horário?</summary>
+        <p class="muted">Clique em <em>Agendar</em> e envie a data/hora desejada pelo WhatsApp. É solicitado um sinal para reserva.</p>
+      </details>
+      <details>
+        <summary>Tem maquiagem à prova d’água?</summary>
+        <p class="muted">Sim. Utilizo preparação de pele e produtos de alta fixação, com opções à prova d’água.</p>
+      </details>
+      <details>
+        <summary>Faz prova de noiva?</summary>
+        <p class="muted">Sim, a prova é agendada separadamente para definirmos pele, olhos e lábios com tranquilidade.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ======= Footer ======= -->
+  <footer>
+    <div class="container section" style="padding:32px 0">
+      <div class="foot">
+        <div>
+          <div class="logo" style="margin-bottom:8px"><span>lara <mark>luíza</mark> makeup</span></div>
+          <p class="muted">Beleza natural com pele glow — noivas, madrinhas e formandas.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
+            <a class="btn btn--ghost" href="https://www.instagram.com/laraluizamakeup_/" target="_blank" rel="noopener" aria-label="Instagram">@laraluizamakeup_</a>
+            <a class="btn btn--primary" href="https://wa.me/5531999999999?text=Oi%2C+gostaria+de+agendar" target="_blank" rel="noopener" aria-label="Whatsapp">Agendar no WhatsApp</a>
+          </div>
+        </div>
+        <div>
+          <h3 style="margin:0 0 10px">Contato & horário</h3>
+          <ul class="muted" style="margin:0;padding-left:1.1rem">
+            <li>Lourdes — Belo Horizonte</li>
+            <li>Seg–Sex 9h–19h • Sáb 8h–18h</li>
+            <li>E-mail: <!-- TODO: email --> </li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright" style="margin-top:16px">© <span id="year"></span> Lara Luíza Makeup. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ======= Scripts ======= -->
+  <script>
+    // ano dinâmico
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // menu mobile
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      const open = mobileMenu.style.display === 'flex';
+      mobileMenu.style.display = open ? 'none' : 'flex';
+      menuBtn.setAttribute('aria-expanded', String(!open));
+    });
+
+    // smooth scroll para âncoras
+    document.querySelectorAll('a[href^="#"]').forEach(link=>{
+      link.addEventListener('click', e=>{
+        const id = link.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el){
+          e.preventDefault();
+          el.scrollIntoView({behavior:'smooth', block:'start'});
+          // fecha menu no mobile após navegação
+          if(getComputedStyle(menuBtn).display !== 'none'){
+            mobileMenu.style.display = 'none';
+            menuBtn.setAttribute('aria-expanded','false');
+          }
+        }
+      })
+    });
+  </script>
+
+  <!-- ======= Schema.org (opcional) ======= -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"LocalBusiness",
+    "name":"Lara Luíza Makeup",
+    "description":"Maquiadora em BH (Lourdes). Noivas, madrinhas e formandas. Beleza natural e pele glow.",
+    "areaServed":"Belo Horizonte, MG",
+    "address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"},
+    "sameAs":["https://www.instagram.com/laraluizamakeup_/"],
+    "url":"https://example.com", 
+    "telephone":"+55-31-99999-9999"
+  }
+  </script>
+</body>
+</html>
